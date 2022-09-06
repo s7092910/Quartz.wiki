@@ -24,7 +24,7 @@ The debug subcommand is used to turn on or off the debug mode for Quartz. Debug 
 * The NGUI UICamera debug is shown in the top left corner of the screen
 
 <p align="center" width="100%">
-    <img src="../images/NGUI-Debug-Tool.png"> <br>
+    <img src="https://github.com/s7092910/Quartz/blob/main/images/NGUI-Debug-Tool.png"> <br>
     An example of the NGUI UICamera debug
 </p>
 
