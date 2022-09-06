@@ -45,7 +45,7 @@ Some controllers have additional attributes that is added to the widget that has
 ## Quartz.Spinner
 
 <p align="center" width="100%">
-    <img width="33%" src="../images/Spinner.gif"> <br>
+    <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/Spinner.gif"> <br>
     The Spinner being used in SMXhud to show the player having an available skill
     point
 </p>
@@ -71,7 +71,7 @@ The controller is added to the widget that is to be spun by the controller
 ## Quartz.DialIndicator
 
 <p align="center" width="100%">
-    <img width="33%" src="../images/Dial-Indicator.gif"> <br>
+    <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/Dial-Indicator.gif"> <br>
     The Dial Indicator being used in SMXui as a fuel gauge in the vehicle screen
 </p>
 
@@ -166,7 +166,7 @@ XML Binding | Description
 ## Quartz.Backpack
 
 <p align="center" width="100%">
-    <img width="33%" src="../images/Backpack.png"> <br>
+    <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/Backpack.png"> <br>
     Quartz.Backpack being used in SMXui to show players which slots are <br>
     locked and what items match their search in their inventory
 </p>
@@ -187,7 +187,7 @@ the child `ItemStack` controllers to be replaced with `Quartz.ItemStack`.
 #### Locked Slots
 
 <p align="center" width="100%">
-    <img width="33%" src="../images/BackpackLockable.gif"> <br>
+    <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/BackpackLockable.gif"> <br>
     Quartz.Backpack being used in SMXui to show players which slots<br>
     and their items, match their search in their inventory
 </p>
@@ -199,7 +199,7 @@ use the first found widget with a `ComboBoxInt` controller attached to it.
 #### Inventory Search
 
 <p align="center" width="100%">
-    <img width="33%" src="../images/BackpackSearch.gif"> <br>
+    <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/BackpackSearch.gif"> <br>
     Quartz.Backpack being used in SMXui to show players which slots are <br>
     locked
 </p>
