@@ -17,7 +17,7 @@ individual xml element that can be added to the XUi xml files.
 ## Curved Label
 
 <p align="center" width="100%">
-    <img width="33%" src="../images/CurvedLabel1.png"> <br>
+    <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/CurvedLabel1.png"> <br>
     A curved label displayed in game
 </p>
 
@@ -51,7 +51,7 @@ The widget is added the same way as other widgets, where it is defined in the xm
 ```
 
 <p align="center" width="100%">
-    <img width="33%" src="../images/CurvedLabel2.png"> <br>
+    <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/CurvedLabel2.png"> <br>
     A curved label displayed in game with <br>
     flip="true" and draw_outwards="true"
 </p>
@@ -66,7 +66,7 @@ and using the scroll wheel on their mouse. If a `scrollbar` is attached to the `
 ### Using the ScrollView
 
 <p align="center" width="100%">
-    <img width="33%" src="../images/Scrollview.gif"> <br>
+    <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/Scrollview.gif"> <br>
     The player's backpack using the scrollview in the SMXui <br>
     ZMXuiCPPBM addon
 </p>
@@ -118,7 +118,7 @@ size of the `scrollview`.
 ## Scrollbar
 
 <p align="center" width="100%">
-    <img width="33%" src="../images/Scrollbar.gif"> <br>
+    <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/Scrollbar.gif"> <br>
     The player's backpack using the scrollview with a scrollbar <br>
     in the SMXui ZMXuiCPPBM addon
 </p>
