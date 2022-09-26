@@ -15,6 +15,7 @@ Welcome to the Quartz. Quartz is a UI modding framework for 7 Days to Die. It ad
 * `Quartz.Spinner` spins the view that it is attached to
 * `Quartz.DialIndicator` makes the view that it is attached to act like a dial indicator, useful to make a speedometer or
 fuel tank gauge
+* `Quartz.ContainerStandardControls` an updated `ContainerStandardControls` controller that includes proper interaction with inventory based controllers with individually locked slots.
 * `Quartz.ItemStack` an updated `ItemStack` controller that includes some additional bindings and features
 * `Quartz.Backpack` an updated `Backpack` controller that includes new features like search
 * `Quartz.LootContainer` an updated `LootContainer` controller that includes new features like search
@@ -22,6 +23,7 @@ fuel tank gauge
 * `Quartz.MapInvitesListEntry` an updated `MapInvitesListEntry` controller that includes new bindings
 * `Quartz.MapWaypointListEntry` an updated `MapWaypointListEntry` controller that includes new bindings
 * `Quartz.RandomTexture` allows textures to be randomly selected to be displayed when the window holding the element with the controller is opened
+* `Quartz.RandomText` allows text to be randomly selected to be displayed when the window holding the element with the controller is opened
 
 ### Changes to Vanilla Widgets and Controllers
 
