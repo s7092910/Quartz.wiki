@@ -115,11 +115,53 @@ Notes:
 
 ## Quartz.ItemStack
 
+This controller is an extension of the vanilla `ContainerStandardControls` controller. Some of the features of the `Quartz.ContainerStandardControls`
+requires the use of the `Quartz.Backpack`, `Quartz.LootContainer`, or `Quartz.VehicleContainer` controllers and the `Quartz.ItemStack` controllers. The `Quartz.Backpack`, `Quartz.LootContainer`, or `Quartz.VehicleContainer` controllers have to be 
+
+The `Quartz.ContainerStandardControls` controller features when used in conjuction of the controllers mentioned above, are as followed:
+
+* Allowing the locking and unlocking of individual slots by either holding a key binding (default `left alt`) while clicking an idividual slot or, clicking on a button that enables or disables the locking or unlocking of individual slots when clicking on the slot. When the button is enabled, it allows the user to lock or unlock the individual slot when clicking on the slot.
+
+### Using the ContainerStandardControls Controller
+
+```XML
+<Widget
+    ...
+    controller="Quartz.ContainerStandardControls, Quartz"
+    ...
+/>
+```
+
+The widget with the `Quartz.ContainerStandardControls` controller requires a child `<button>` widget, to enable or disable the locking or unlocking of individual slots when the button is pressed. The `<button>` widget must have the name `btnIndividualLock` for this to work. See below for an example of this.
+
+```XML
+<Widget
+    ...
+    controller="Quartz.ContainerStandardControls, Quartz"
+    ...>
+   <button
+        name="btnIndividualLock"
+        ...
+    />
+</Widget>
+```
+
+### Additional ContainerStandardsControls Bindings
+
+XML Binding | Description
+---------|----------
+`{totallockedslotscount}`           | How many inventory slots are currently being locked.
+`{combolockedslots}`                | How many inventory slots are locked using the `ComboBoxInt`
+`{individuallockedslotscount}`      | How many inventory slots are locked using the individual locking system
+`{unlockedslotscount}`              | How many unlocked slots are in the inventory
+
+## Quartz.ItemStack
+
 This controller is an extension of the vanilla `ItemStack` controller. Some of the features of the `Quartz.ItemStack`
 requires the use of the `Quartz.Backpack`, `Quartz.LootContainer`, or `Quartz.VehicleContainer` controllers. Those controllers
 need to be attached as a controller to a parent widget of the widget containing the `Quartz.ItemStack` controller.
 
-The `Quartz.ItemStack` controller when used in conjuction of the controllers mentioned above, are as followed:
+The `Quartz.ItemStack` controller features when used in conjuction of the controllers mentioned above, are as followed:
 
 * Showing if the `ItemStack` is locked when using the inventory locking system in 7 Days to Die
 * Showing if the `ItemStack` is found or not in a search result.
