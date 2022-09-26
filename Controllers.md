@@ -6,7 +6,7 @@ Quartz in your mod, that you point your users to the [Quartz Nexus Mod page](htt
 
 ## The Controllers
 
-* [`Quartz.Spinner`](#quartzspinner) spins the widget that it is attached to
+* `Quartz.Spinner`(#quartzspinner) spins the widget that it is attached to
 * [`Quartz.DialIndicator`](#quartzdialindicator) makes the widget that it is attached to act like a dial indicator, useful to make a speedometer or
 fuel tank gauge
 * [`Quartz.ContainerStandardControls`](#quartzcontainerstandardcontrols) an updated `ContainerStandardControls` controller that includes proper interaction with inventory based controllers with individually locked slots.
