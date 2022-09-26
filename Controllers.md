@@ -6,17 +6,17 @@ Quartz in your mod, that you point your users to the [Quartz Nexus Mod page](htt
 
 ## The Controllers
 
-* `Quartz.Spinner`(#quartzspinner) spins the widget that it is attached to
-* [`Quartz.DialIndicator`](#quartzdialindicator) makes the widget that it is attached to act like a dial indicator, useful to make a speedometer or
+* [`Quartz.Spinner`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzspinner) spins the widget that it is attached to
+* [`Quartz.DialIndicator`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzdialindicator) makes the widget that it is attached to act like a dial indicator, useful to make a speedometer or
 fuel tank gauge
-* [`Quartz.ContainerStandardControls`](#quartzcontainerstandardcontrols) an updated `ContainerStandardControls` controller that includes proper interaction with inventory based controllers with individually locked slots.
-* [`Quartz.ItemStack`](#quartzitemstack) an updated `ItemStack` controller that includes some additional bindings and features
-* [`Quartz.Backpack`](#quartzbackpack) an updated `Backpack` controller that includes new features like search
-* [`Quartz.LootContainer`](#quartzlootcontainer) an updated `LootContainer` controller that includes new features like search
-* [`Quartz.VehicleContainer`](#quartzvehiclecontainer) an updated `VehicleContainer` controller that includes new features like search
-* [`Quartz.MapInvitesListEntry`](#quartzmapinviteslistentry) an updated `MapInvitesListEntry` controller that includes new bindings
-* [`Quartz.MapWaypointListEntry`](#quartzmapwaypointlistentry) an updated `MapWaypointListEntry` controller that includes new bindings
-* [`Quartz.RandomTexture`](#quartzrandomtexture) allows textures to be randomly selected to be displayed when the window holding the element with the controller is opened
+* [`Quartz.ContainerStandardControls`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzcontainerstandardcontrols) an updated `ContainerStandardControls` controller that includes proper interaction with inventory based controllers with individually locked slots.
+* [`Quartz.ItemStack`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzitemstack) an updated `ItemStack` controller that includes some additional bindings and features
+* [`Quartz.Backpack`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzbackpack) an updated `Backpack` controller that includes new features like search
+* [`Quartz.LootContainer`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzlootcontainer) an updated `LootContainer` controller that includes new features like search
+* [`Quartz.VehicleContainer`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzvehiclecontainer) an updated `VehicleContainer` controller that includes new features like search
+* [`Quartz.MapInvitesListEntry`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzmapinviteslistentry) an updated `MapInvitesListEntry` controller that includes new bindings
+* [`Quartz.MapWaypointListEntry`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzmapwaypointlistentry) an updated `MapWaypointListEntry` controller that includes new bindings
+* [`Quartz.RandomTexture`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzrandomtexture) allows textures to be randomly selected to be displayed when the window holding the element with the controller is opened
 
 ## Add the controller in XML
 
