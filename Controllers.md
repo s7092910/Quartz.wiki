@@ -1,13 +1,15 @@
 # Using the new Controllers in your mod
 
-Once Quartz is added to your mod as shown in the [README.md](../README.md),
-you can start using the new controllers in your mod.
+Once Quartz is installed as a mod in the 7 Days to Die mod folder,
+you can start using the new controllers in your mod. Do make sure that if you do use
+Quartz in your mod, that you point your users to the [Quartz Nexus Mod page](https://www.nexusmods.com/7daystodie/mods/2409/) to download Quartz.
 
 ## The Controllers
 
 * [`Quartz.Spinner`](#quartzspinner) spins the widget that it is attached to
 * [`Quartz.DialIndicator`](#quartzdialindicator) makes the widget that it is attached to act like a dial indicator, useful to make a speedometer or
 fuel tank gauge
+* `Quartz.ContainerStandardControls` an updated `ContainerStandardControls` controller that includes proper interaction with inventory based controllers with individually locked slots.
 * [`Quartz.ItemStack`](#quartzitemstack) an updated `ItemStack` controller that includes some additional bindings and features
 * [`Quartz.Backpack`](#quartzbackpack) an updated `Backpack` controller that includes new features like search
 * [`Quartz.LootContainer`](#quartzlootcontainer) an updated `LootContainer` controller that includes new features like search
