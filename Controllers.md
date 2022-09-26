@@ -113,7 +113,7 @@ Notes:
 * The angles here are using Unity's rotation system.
 * To have the indicator to go from right to left, add negatives to the range values and the indicator value
 
-## Quartz.ItemStack
+## Quartz.ContainerStandardControls
 
 This controller is an extension of the vanilla `ContainerStandardControls` controller. Some of the features of the `Quartz.ContainerStandardControls`
 requires the use of the `Quartz.Backpack`, `Quartz.LootContainer`, or `Quartz.VehicleContainer` controllers and the `Quartz.ItemStack` controllers. The `Quartz.Backpack`, `Quartz.LootContainer`, or `Quartz.VehicleContainer` controllers have to be 
