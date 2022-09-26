@@ -172,7 +172,7 @@ XML Binding | Description
 </p>
 
 This controller is an extension of the vanilla `Backpack` controller. Both the Search and Slot locking features require
-the child `ItemStack` controllers to be replaced with `Quartz.ItemStack`.
+the child `ItemStack` controllers to be replaced with `Quartz.ItemStack`. The locking of individual slots requires both the `Quartz.ItemStack` controllers and the `ContainerStandardControls` controller in the same window to be replaced `Quartz.ContainerStandardControls`
 
 ### Using the Backpack Controller
 
@@ -194,7 +194,12 @@ the child `ItemStack` controllers to be replaced with `Quartz.ItemStack`.
 
 7 Days to Die has a inventory locking feature that is disabled in the vanilla UI. To enable the inventory locking,
 a combobox with the `ComboBoxInt` controller has to be within the same window. The `Quartz.Backpack` controller will
-use the first found widget with a `ComboBoxInt` controller attached to it.
+use the first found widget with a `ComboBoxInt` controller attached to it, that is a child of `ContainerStandardControls` or `Quartz.ContainerStandardControls`.
+
+If the `Quartz.Backpack`, `Quartz. ItemStack` and `Quartz.ContainerStandardControls` are used together, it allows the player
+to decide which slots in the Backpack can be locked or unlocked. This can be done by the user, by holding down `left Alt`
+while clicking on a slot. If the slot is already locked, it will be unlocked if the slot is not locked by the `ComboBoxInt` controller.
+This key binding can be changed if the player has the **Gears Mod Manager installed**.
 
 #### Inventory Search
 
@@ -210,7 +215,7 @@ use the first found widget with a `TextInput` controller attached to it.
 
 ## Quartz.LootContainer
 
-This controller is an extension of the vanilla `LootContainer` controller. Both the Search and Slot locking features require the child ItemStack controllers to be `Quartz.ItemStack`.
+This controller is an extension of the vanilla `LootContainer` controller. Both the Search and Slot locking features require the child ItemStack controllers to be `Quartz.ItemStack`. The locking of individual slots requires both the `Quartz.ItemStack` controllers and the `ContainerStandardControls` controller in the same window to be replaced `Quartz.ContainerStandardControls`.
 
 ### Using the LootContainer Controller
 
@@ -224,9 +229,24 @@ The usage is the same as the [`Quartz.Backpack`](#using-the-backpack-controller)
 >
 ```
 
+#### Locked Slots
+
+7 Days to Die has a inventory locking feature that is disabled in the vanilla UI. To enable the inventory locking,
+a combobox with the `ComboBoxInt` controller has to be within the same window. The `Quartz.Backpack` controller will
+use the first found widget with a `ComboBoxInt` controller attached to it, that is a child of `ContainerStandardControls` or `Quartz.ContainerStandardControls`.
+
+The locked slots are saved per Loot Container. If the players are on a server, if two different players open up the same secure loot container with locked slots, they will see the same locked slots.
+
+If the `Quartz.LootContainer`, `Quartz. ItemStack` and `Quartz.ContainerStandardControls` controllers are used together, it allows the player
+to decide which slots in the LootContainer can be locked or unlocked. This can be done by the user, by holding down `left Alt`
+while clicking on a slot. If the slot is already locked, it will be unlocked if the slot is not locked by the `ComboBoxInt` controller.
+This key binding can be changed if the player has the **Gears Mod Manager installed**.
+
+**Note**: Due to a limitation of the game and keeping Quartz to be only required on the client, the saved locked slots are only usable on secure loot containers, like player placed chests. As soon as they become unsecured, the locked slots are wiped from the loot container. As well as the `ComboBoxInt` will be disabled. Also clearing or adding a password on a secure loot container will clear the locked slots.
+
 ## Quartz.VehicleContainer
 
-This controller is an extension of the vanilla `VehicleContainer` controller. Both the Search and Slot locking features require the child ItemStack controllers to be `Quartz.ItemStack`.
+This controller is an extension of the vanilla `VehicleContainer` controller. Both the Search and Slot locking features require the child ItemStack controllers to be `Quartz.ItemStack`. The locking of individual slots requires both the `Quartz.ItemStack` controllers and the `ContainerStandardControls` controller in the same window to be replaced `Quartz.ContainerStandardControls`.
 
 ### Using the VehicleContainer Controller
 
@@ -239,6 +259,21 @@ The usage is the same as the [`Quartz.Backpack`](#using-the-backpack-controller)
     ...
 >
 ```
+
+#### Locked Slots
+
+7 Days to Die has a inventory locking feature that is disabled in the vanilla UI. To enable the inventory locking,
+a combobox with the `ComboBoxInt` controller has to be within the same window. The `Quartz.Backpack` controller will
+use the first found widget with a `ComboBoxInt` controller attached to it, that is a child of `ContainerStandardControls` or `Quartz.ContainerStandardControls`.
+
+The locked slots are saved per vehicle. If the players are on a server, if two different players open up the same vehicle with locked slots, they will see the same locked slots.
+
+If the `Quartz.VehicleContainer`, `Quartz. ItemStack` and `Quartz.ContainerStandardControls` controllers are used together, it allows the player
+to decide which slots in the VehicleContainer can be locked or unlocked. This can be done by the user, by holding down `left Alt`
+while clicking on a slot. If the slot is already locked, it will be unlocked if the slot is not locked by the `ComboBoxInt` controller.
+This key binding can be changed if the player has the **Gears Mod Manager installed**.
+
+**Note**: Due to a limitation of the game and keeping Quartz to be only required on the client, the existing saved locked slots for a vehicle will be cleared if a player clears or adds a password on that vehicle.
 
 ## Quartz.MapInvitesListEntry
 
@@ -280,12 +315,6 @@ XML Binding | Description
 ---------|----------
 `{isempty}`                         | Is the entry empty
 
-## Quartz.RandomTexture
-
-This controller allows replacing of a texture in a `<texture>` element randomly each time the window containing
-the `<texture>` element is opened. For example, this can be used to replace the main menu background
-every time the main menu is opened up.
-
 ### Using the RandomTexture Controller
 
 ```XML
@@ -321,3 +350,47 @@ In the `<texture>` element, in the `texture` attribute, add the `{randomtexture}
 XML Binding | Description
 ---------|----------
 `{randomtexture}`                         | The binding to fetch the random texture when the window is opened
+
+## Quartz.RandomText
+
+This controller allows replacing of a text in a `label` element randomly each time the window containing
+the `<label>` element is opened. For example, this can be used to replace the text
+every time the main menu is opened up.
+
+### Using the RandomText Controller
+
+```XML
+<Widget
+    ...
+    controller="Quartz.RandomText, Quartz"
+
+    text="string" - The list of textures is used to pick which texture to return in the {randomtext} binding. 
+        Each new text must be seperated by a `,`. If the text is a Localization key, the text in the Localization file belonging to that key will be returned instead.
+
+    ...
+>
+```
+
+The controller can be placed in the `<label>` element or any parent elements. And example of the string value in the
+`text` attribute is as followed
+
+```Text
+    "RandomText1","RandomText2","RandomText3"
+```
+
+In the `<text>` element, in the `text` attribute, add the `{randomtext}` binding, for example:
+
+```XML
+<label
+    ...
+    text="{randomtext}"
+    ...
+>
+```
+
+### Additional RandomText Bindings
+
+XML Binding | Description
+---------|----------
+`{randomtext}`                         | The binding to fetch the random text when the window is opened
+
