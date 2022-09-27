@@ -410,8 +410,8 @@ every time the main menu is opened up.
     controller="Quartz.RandomText, Quartz"
 
     texts="string" - The list of textures is used to pick which texture to return in the {randomtext} binding. 
-        Each new text must be seperated by a `,`. If the text is a Localization key, the text in the Localization file 
-belonging to that key will be returned instead.
+        Each new text must be seperated by a `,`. If the text is a Localization key, the text in the 
+        Localization file belonging to that key will be returned instead.
 
     ...
 >
