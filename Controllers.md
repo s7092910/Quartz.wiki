@@ -17,6 +17,7 @@ fuel tank gauge
 * [`Quartz.MapInvitesListEntry`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzmapinviteslistentry) an updated `MapInvitesListEntry` controller that includes new bindings
 * [`Quartz.MapWaypointListEntry`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzmapwaypointlistentry) an updated `MapWaypointListEntry` controller that includes new bindings
 * [`Quartz.RandomTexture`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzrandomtexture) allows textures to be randomly selected to be displayed when the window holding the element with the controller is opened
+* [`Quartz.RandomText`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzrandomtext) allows text to be randomly selected to be displayed when the window holding the element with the controller is opened
 
 ## Add the controller in XML
 
@@ -408,18 +409,19 @@ every time the main menu is opened up.
     ...
     controller="Quartz.RandomText, Quartz"
 
-    text="string" - The list of textures is used to pick which texture to return in the {randomtext} binding. 
-        Each new text must be seperated by a `,`. If the text is a Localization key, the text in the Localization file belonging to that key will be returned instead.
+    texts="string" - The list of textures is used to pick which texture to return in the {randomtext} binding. 
+        Each new text must be seperated by a `,`. If the text is a Localization key, the text in the Localization file 
+belonging to that key will be returned instead.
 
     ...
 >
 ```
 
 The controller can be placed in the `<label>` element or any parent elements. And example of the string value in the
-`text` attribute is as followed
+`texts` attribute is as followed
 
 ```Text
-    "RandomText1","RandomText2","RandomText3"
+    "RandomText1,RandomText2,RandomText3"
 ```
 
 In the `<text>` element, in the `text` attribute, add the `{randomtext}` binding, for example:
