@@ -8,6 +8,7 @@ you can start using the new widgets in your mod.
 * [`curvedlabel`](#curved-label) A label that curves the text
 * [`scrollview`](#scrollview) A widget container that is scrollable
 * [`scrollbar`](#scrollbar) A scrollbar that is usable with the `scrollview` to scroll the `scrollview`
+* [`videoplayer`](#videoplayer) A widget that is able to play videos on it.
 
 ## Overview on using the Widgets
 
@@ -195,3 +196,32 @@ Either the `foregroundname` or the `foregroundsprite` must be set for the `scrol
 feature to scroll will not be available.
 
 It is recommended if you use a `<button>` for either the handle or the background that `hoverscale` is set to 1.
+
+## VideoPlayer
+
+The VideoPlayer is a new widget that displays and plays a video in the UI. This can be useful to show tutorials to players or add
+some spice to the UI. The videoplayer is able to play videos that are on the user's pc or it can fetch the video from an online source.
+
+### Using the Video Player
+
+The widget is added the same way as other widgets, where it is defined in the xml as its own element.
+
+```XML
+<videoplayer
+    ...
+    video="string" - The path to the video file. If the video is provided in the mod folder, it can be easily accessed by 
+       `@modfolder(Your Mod's Name Here):path to video in the mod folder`. You can also give an `http://` link to load the video from
+
+    restartonopen="true|false" - If the video player should start from the beginning when the UI window holding the videoplayer is opened
+
+    autoplay="true|false" - If the video player should autoplay the video when either the UI window holding the videoplayer is opened or
+        if a new video path has been set.
+
+    loop="true|false" - If the video player should loop the video once the video has finished playing.
+    ...
+/>
+```
+
+#### Supported video files
+
+See Unity's [Video file compatibility page](https://docs.unity3d.com/Manual/VideoSources-FileCompatibility.html)
