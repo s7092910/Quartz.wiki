@@ -18,6 +18,7 @@ fuel tank gauge
 * [`Quartz.MapWaypointListEntry`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzmapwaypointlistentry) an updated `MapWaypointListEntry` controller that includes new bindings
 * [`Quartz.RandomTexture`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzrandomtexture) allows textures to be randomly selected to be displayed when the window holding the element with the controller is opened
 * [`Quartz.RandomText`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzrandomtext) allows text to be randomly selected to be displayed when the window holding the element with the controller is opened
+* [`Quartz.RandomVideo`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzrandomvideo) allows a video to be randomly selected to be played when the window holding the element with the controller is opened, requires being paired up with the Quartz.VideoPlayer widget.
 
 ## Add the controller in XML
 
@@ -409,7 +410,7 @@ every time the main menu is opened up.
     ...
     controller="Quartz.RandomText, Quartz"
 
-    texts="string" - The list of textures is used to pick which texture to return in the {randomtext} binding. 
+    texts="string" - The list of strings is used to pick which string to return in the {randomtext} binding. 
         Each new text must be seperated by a `,`. If the text is a Localization key, the text in the 
         Localization file belonging to that key will be returned instead.
 
@@ -439,4 +440,47 @@ In the `<text>` element, in the `text` attribute, add the `{randomtext}` binding
 XML Binding | Description
 ---------|----------
 `{randomtext}`                         | The binding to fetch the random text when the window is opened
+
+## Quartz.RandomVideo
+
+This controller allows replacing of a video in a `videoplayer` element randomly each time the window containing
+the `<videplayer>` element is opened. For example, this can be used to replace a background video
+every time the main menu is opened up.
+
+### Using the RandomVideo Controller
+
+```XML
+<Widget
+    ...
+    controller="Quartz.RandomVideo, Quartz"
+
+    videos="string" - The list of video paths is used to pick which video path to return in the {randomvideo} binding. 
+        Each new video path must be seperated by a `,`.
+
+    ...
+>
+```
+
+The controller can be placed in the `<videoplayer>` element or any parent elements. And example of the string value in the
+`videos` attribute is as followed
+
+```Text
+    "@modfolder:Videos/test1.mp4,@modfolder:Videos/test2.mp4,Textures/UI/background"
+```
+
+In the `<videoplayer>` element, in the `text` attribute, add the `{randomvideo}` binding, for example:
+
+```XML
+<videoplayer
+    ...
+    video="{randomvideo}"
+    ...
+>
+```
+
+### Additional RandomText Bindings
+
+XML Binding | Description
+---------|----------
+`{randomvideo}`                         | The binding to fetch the random video when the window is opened
 
