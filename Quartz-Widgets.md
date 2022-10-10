@@ -210,7 +210,7 @@ The widget is added the same way as other widgets, where it is defined in the xm
 <videoplayer
     ...
     video="string" - The path to the video file. If the video is provided in the mod folder, it can be easily accessed by 
-       `@modfolder(Your Mod's Name Here):path to video in the mod folder`. You can also give an `http://` link to load the video from
+       `@modfolder(Your Mods Name Here):path to video in the mod folder`. You can also give an `http://` link to load the video from
 
     restartonopen="true|false" - If the video player should start from the beginning when the UI window holding the videoplayer is opened
 
