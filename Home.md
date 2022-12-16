@@ -29,6 +29,10 @@ fuel tank gauge
 
 * Allows `mapViewTexture` to be resized to different aspect ratios, no more 1:1 aspect ratios for the map
 
+### Custom Fonts
+
+* Allows the loading and usage of custom fonts in place of the Vanilla font. [Tutorial](https://github.com/s7092910/Quartz/wiki/Custom-Fonts)
+
 ### UI Debugging
 
 * Adds a console command `quartz debug` that enables some debugging information and logging to the console
