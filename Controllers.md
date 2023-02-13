@@ -14,6 +14,7 @@ fuel tank gauge
 * [`Quartz.Backpack`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzbackpack) an updated `Backpack` controller that includes new features like search
 * [`Quartz.LootContainer`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzlootcontainer) an updated `LootContainer` controller that includes new features like search
 * [`Quartz.VehicleContainer`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzvehiclecontainer) an updated `VehicleContainer` controller that includes new features like search
+* [`Quartz.ItemInfoWindow`](https://github.com/s7092910/Quartz/wiki/Controllers#quartziteminfowindow) an updated `ItemInfoWindow` controller that includes new bindings and allows more than 7 item stats to be displayed
 * [`Quartz.MapInvitesListEntry`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzmapinviteslistentry) an updated `MapInvitesListEntry` controller that includes new bindings
 * [`Quartz.MapWaypointListEntry`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzmapwaypointlistentry) an updated `MapWaypointListEntry` controller that includes new bindings
 * [`Quartz.RandomTexture`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzrandomtexture) allows textures to be randomly selected to be displayed when the window holding the element with the controller is opened
@@ -320,6 +321,47 @@ while clicking on a slot. If the slot is already locked, it will be unlocked if 
 This key binding can be changed if the player has the **Gears Mod Manager installed**.
 
 **Note**: Due to a limitation of the game and keeping Quartz to be only required on the client, the existing saved locked slots for a vehicle will be cleared if a player clears or adds a password on that vehicle.
+
+## Quartz.ItemInfoWindow
+
+This controller is an extension of the vanilla `ItemInfoWindow` controller. It has some new bindings for each `display_entry` from a `item_display_info` entry in the `ui_display.xml`. This controller also allows showing of an icon based on a stat's `display_entry` in the ui_display.xml.
+
+### Using the ItemInfoWindow Controller
+
+```XML
+<Widget
+    ...
+    controller="Quartz.ItemInfoWindow, Quartz"
+    ...
+>
+```
+
+### Adding an icon to a `display_entry` in the ui_display.xml
+
+```XML
+<item_display_info>
+  ...
+  <display_entry
+      ...
+      icon="icon name"
+      ...
+  />
+  ...
+</item_display_info>
+```
+
+### Additional ItemInfoWindow Bindings
+
+XML Binding | Description
+---------|----------
+`{itemstattitle-#}`                | The title for the stat entry
+`{itemstaticon-#}`                 | The icon for the stat entry as set in the icon attribute in the `display_entry`
+`{itemstatmain-#}`                 | The main stat number by itself, it does not include the compared value when the window is comparing two items
+`{itemstatcompare-#}`              | The compared stat number by itself, when the window is comparing two items. Returns "" when not comparing two items
+`{itemstatincrease-#}`             | Returns `true` if the compared stat is better than the currently viewed item's stat.
+`{itemstat-#}`                     | The main stat number with the compared stat number in `()` if comparing two items. The compared stat number will be either green or red is the compared stat is better or worse than the currently view item's stat.
+
+**Note**: The # in the bindings is the index of the `display_entry` in the `item_display_info`. For example, if the binding `{itemstattitle-1}` is used, it will return the title for the first `display_entry` in the `item_display_info`.
 
 ## Quartz.MapInvitesListEntry
 
