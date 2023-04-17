@@ -1,4 +1,4 @@
-With Quartz 1.7.0, the vanilla `XUiC_HUDStatBar` has been split into multiple `XUiControllers`. All of these new controllers take advantage of Quartz's `XUiC_HUDStatbar`.
+With Quartz 1.7.0, the vanilla `XUiC_HUDStatBar` has been split into multiple `XUiControllers`. All of these new controllers take advantage of Quartz's `XUiC_HUDStatbar`. To see a list of the controllers replacing the `XUiC_HUDStatBar`, look [here](https://github.com/s7092910/Quartz/wiki/HUD-StatBars#hudstatbar-controllers-included-in-quartz)
 
 ## What is XUiC_HUDStatbar
 
