@@ -33,9 +33,9 @@ The abstract HUDStatbar will handle the filling and refreshing of the xml bindin
 The HUDStatbar also has 2 other methods that can be overridden. These are as followed
 
 ```csharp
-protected virtual bool HasChanged()
+protected virtual bool HasChanged();
 
-protected virtual bool IsStatVisible()
+protected virtual bool IsStatVisible();
 ```
 
 * `HasChanged()` returns true if the stat has been changed. You can override this method to add additional checks to see if the stat has changed. Or if you want to prevent the updating based on certain states. For example, if the player is not in a vehicle, you could prevent it from checking if the value has been updated.
