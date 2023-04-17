@@ -2,7 +2,7 @@ With Quartz 1.7.0, the vanilla `XUiC_HUDStatBar` has been split into multiple `X
 
 ## What is XUiC_HUDStatbar
 
-XUiC_HUDStatbar or HUDStatbar is an abstract C# class that handles statbars and their common xml bindings. It gives the ability to easily create new statbars for other stats. The HUDStatbar does this by abstracting away the filling and the handling of the xml bindings, so that any child classes only need to implement 4 methods. This allows easily adding a statbar for a new stat in C#.
+`XUiC_HUDStatbar` or `HUDStatbar` is an abstract C# class that handles statbars and their common xml bindings. It gives the ability to easily create new statbars for other stats. The HUDStatbar does this by abstracting away the filling and the handling of the xml bindings, so that any child classes only need to implement 4 methods. This allows easily adding a statbar for a new stat in C#.
 
 ## Extending the HUDStatbar
 
