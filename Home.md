@@ -9,6 +9,8 @@ Welcome to the Quartz. Quartz is a UI modding framework for 7 Days to Die. It ad
 * `curvedlabel` a curved text labels around a central point
 * `scrollview` a scrollable panel that can have other vwidgets inside
 * `scrollbar` a scrollbar that goes with the scrollview
+* `videoplayer` a widget that is able to play videos on it.
+* `maskedtexture` a texture widget that is able to mask the texture with another texture
 
 ### New Controllers
 
