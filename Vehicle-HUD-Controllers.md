@@ -6,9 +6,9 @@ Like the other Quartz `XUiController`, Quartz is required to be installed on the
 
 ## The Controllers
 
-* [`Quartz.HUDVehicle`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzspinner) adds some bindings that are useful for determining visibility for HUD elements related to vehicles.
-* [`Quartz.AttitudeIndicator`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzdialindicator) a controller for an flying vehicle's [Attitude Indicator](https://en.wikipedia.org/wiki/Attitude_indicator), also known as an artificial horizon.
-* [`Quartz.Speedometer`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzcontainerstandardcontrols) a controller for stats related to a vehicles speed. Can be used with [`Quartz.DialIndicator`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzdialindicator) to create a speedometer for a vehicle.
+* [`Quartz.HUDVehicle`](https://github.com/s7092910/Quartz/wiki/Vehicle-HUD-Controllers#quartzhudvehicle) adds some bindings that are useful for determining visibility for HUD elements related to vehicles.
+* [`Quartz.AttitudeIndicator`](https://github.com/s7092910/Quartz/wiki/Vehicle-HUD-Controllers#quartzattitudeindicator) a controller for an flying vehicle's [Attitude Indicator](https://en.wikipedia.org/wiki/Attitude_indicator), also known as an artificial horizon.
+* [`Quartz.Speedometer`](https://github.com/s7092910/Quartz/wiki/Vehicle-HUD-Controllers#quartzspeedometer) a controller for stats related to a vehicles speed. Can be used with [`Quartz.DialIndicator`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzdialindicator) to create a speedometer for a vehicle.
 
 ## Quartz.HUDVehicle
 
