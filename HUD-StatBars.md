@@ -84,3 +84,38 @@ Quartz Controller | Vanilla Stat
 `Quartz.HUDStealth`    | Stealth
 `Quartz.VehicleHealth` | VehicleHealth
 `Quartz.VehicleGas`    | VehicleGas
+`Quartz.HUDCVar`       | _new_
+
+## Quartz.HUDCVar
+
+The `HUDCVar` statbar is used to easily create a statbar by using a CVar as the stat. This controller like the HUDStatbar will detect if there is a change in the value of the Cvar and update the bindings and the `BarContent`. This allows modders to not worry about requiring a controller that is refreshing the xml bindings when making a statbar using a CVar.
+
+### Using the HUDCVar Controller
+```XML
+<Widget
+    ...
+    controller="Quartz.HUDCVar, Quartz"
+    
+    cvar_name="string" - The name of the CVar to use for the statbar
+
+    max_value="float" - The max value of the statbar. This is used to determine the xml bindings
+            related to the max value of the statbar along with the amount to fill the 
+            statbar.
+    ...
+/>
+```
+
+## Quartz.HUDStealth
+
+`XUiC_HUDStatBar` when using it to display the stealth stat would move the buff list upwards by 52 if the stat was visible. With the new HUDStealth controller, it is possible to set the offset that the buff list should be moved. So it is possible to have this offset as 0. 
+
+### Using the HUDStealth Controller
+```XML
+<Widget
+    ...
+    controller="Quartz.HUDCVar, Quartz"
+    
+    buff_offset="int" - The offset amount of the buff list.
+    ...
+/>
+```
