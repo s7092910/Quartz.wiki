@@ -56,6 +56,18 @@ One common way of displaying a stat is as a statbar, this is done by adding a sp
 </rect>
 ```
 
+### Changing the Statbar fill animation duration
+
+If there is a `BarContent` being used by the HUDStatbar, it will play a smooth damp animation if there is a change in the fill amount of the bar. A smooth damp animation is an animation smoothed by some spring-damper like function, which will never overshoot. By default, this animation plays out over 300 ms. It is possible to change the duration of this animation with an attribute in xml.
+
+```xml
+<rect 
+  ... 
+  controller="A child HUDStatbar controller" 
+  animation_duration="float" - The duration of the fill animation in seconds.
+  ... >
+```
+
 ### Common HUDStatbar Bindings
 
 Examples will be with for a Health statbar, with the player's health is at 40/200. With a modified max of 60.
