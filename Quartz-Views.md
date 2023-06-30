@@ -34,7 +34,8 @@ very first frame of the sprite must be added in the `sprite` attribute. If that 
 
     spriteprefix="string" - The prefix of all the sprites for the animation. For example, 
         for spriteprefix="uiSpriteAnimated", all sprites with the prefix of _uiSpriteAnimated_ 
-        will be used in the animation. Each sprite found is 1 frame, with the order of the frame being alphabetical.
+        will be used in the animation. Each sprite found is 1 frame, with the order of the 
+        frame being alphabetical.
 
     loop="true|false" - If the animation should loop or not.
 
@@ -70,11 +71,12 @@ The widget is added the same way as other widgets, where it is defined in the xm
     flip="true|false" - If the first line should be at top line or bottom line, 
         default is false
 
-    draw_outwards="true|false" - If the text should be placed going towards the center point or away from the center point,
-        default is false
+    draw_outwards="true|false" - If the text should be placed going towards the center 
+        point or away from the center point, default is false
 
-    justify="left|right|center" - Where the text should justify towards. If left, the text will expand clockwise, right, the
-        text will expand counter clockwise, center the text will expand in both directions
+    justify="left|right|center" - Where the text should justify towards. If left, the 
+        text will expand clockwise, right, the text will expand counter clockwise, 
+        center the text will expand in both directions
     ...
 />
 ```
