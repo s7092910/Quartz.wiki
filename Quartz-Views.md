@@ -30,11 +30,11 @@ very first frame of the sprite must be added in the `sprite` attribute. If that 
     ...
     sprite="string" - The name of the sprite that is the first frame of the animation
     
-    atlas="string" - The UI Atlas containing all of the sprites in the animation. By default, it is `UIAtlas`
+    atlas="string" - The UI Atlas containing all of the sprites in the animation. By default, it is UIAtlas
 
-    spriteprefix="string" - The prefix of all the sprites for the animation. For example, for `spriteprefix="uiSpriteAnimated"`, 
-        all sprites with the prefix of _uiSpriteAnimated_ will be used in the animation. Each sprite found is 1 frame, with the 
-        order of the frame being alphabetical.
+    spriteprefix="string" - The prefix of all the sprites for the animation. For example, 
+        for spriteprefix="uiSpriteAnimated", all sprites with the prefix of _uiSpriteAnimated_ 
+        will be used in the animation. Each sprite found is 1 frame, with the order of the frame being alphabetical.
 
     loop="true|false" - If the animation should loop or not.
 
