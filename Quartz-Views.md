@@ -5,6 +5,7 @@ you can start using the new widgets in your mod.
 
 ## The Widgets
 
+* [`animatedsprite`](#animated-sprite) A sprite that plays an animation
 * [`curvedlabel`](#curved-label) A label that curves the text
 * [`scrollview`](#scrollview) A widget container that is scrollable
 * [`scrollbar`](#scrollbar) A scrollbar that is usable with the `scrollview` to scroll the `scrollview`
@@ -14,6 +15,31 @@ you can start using the new widgets in your mod.
 
 The widgets in Quartz are added to the UI the same way as vanilla UI widgets. Each widget is an
 individual xml element that can be added to the XUi xml files.
+
+## Animated Sprite
+
+The Animated Sprite is an extension of the Sprite view that allows the sprite being displayed to be animated.
+
+### Using the Animated Sprite
+
+The view is added the same way as other view, where it is defined in the xml as its own element. There is a requirement that the
+very first frame of the sprite must be added in the `sprite` attribute. If that attribute is not there, the animated sprite will not be shown.
+
+```XML
+<animatedsprite
+    ...
+    sprite="string" - The name of the sprite that is the first frame of the animation
+    
+    atlas="string" - The UI Atlas containing all of the sprites in the animation. By default, it is `UIAtlas`
+
+    spriteprefix="string" - The prefix of all the sprites for the animation. For example, for `spriteprefix="uiSpriteAnimated"`, all sprites with the prefix of _uiSpriteAnimated_ will be used in the animation. Each sprite found is 1 frame, with the order of the frame being alphabetical.
+
+    loop="true|false" - If the animation should loop or not.
+
+    framerate="integer" - How many frames the animation should go through per second
+    ...
+/>
+```
 
 ## Curved Label
 
