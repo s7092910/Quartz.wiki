@@ -20,6 +20,8 @@ fuel tank gauge
 * [`Quartz.RandomTexture`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzrandomtexture) allows textures to be randomly selected to be displayed when the window holding the element with the controller is opened
 * [`Quartz.RandomText`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzrandomtext) allows text to be randomly selected to be displayed when the window holding the element with the controller is opened
 * [`Quartz.RandomVideo`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzrandomvideo) allows a video to be randomly selected to be played when the window holding the element with the controller is opened, requires being paired up with the Quartz.VideoPlayer widget.
+* [`Quartz.WorkstationFuelGrid`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzworkstationfuelgrid) an updated `WorkstationFuelGrid` controller that allows restricting fuel slots in a workbench to only accept 1 type of item per slot in the grid.
+* [`Quartz.WorkstationToolGrid`](https://github.com/s7092910/Quartz/wiki/Controllers#quartzworkstationtoolgrid) an updated `WorkstationToolGrid` controller that changes how required tools are defined, so they are now defined on the workstation in the blocks.xml instead of through an attribute on the controller, eliminating the need for unique windows for each workstation if they have tools.
 
 ## Add the controller in XML
 
@@ -526,3 +528,95 @@ XML Binding | Description
 ---------|----------
 `{randomvideo}`                         | The binding to fetch the random video when the window is opened
 
+## Quartz.WorkstationFuelGrid
+
+This controller allows replaces the vanilla `WorkstationFuelGrid` controller. This controller allows limiting a fuel slot in a workstation's
+fuel grid to only accept a certain item type. For example, this can be used to set all the fuel slots to only accept wood. One limitation is
+that the item must be a valid fuel type.
+
+### Using the WorkstationToolGrid Controller
+
+Required Fuels are defined in the blocks.xml file for each workstation. If a workstation doesn't have any required fuels defined, the slots
+will act like normal fuel slots, accepting any fuel item.
+
+Defining the workstation's required fuel is done by adding a property to the `Workstation` properties of a workstation in the blocks.xml  
+
+blocks.xml
+```XML
+<block name="workstation_name">
+  <property class="Workstation">
+    ...
+    <property name="RequiredFuels" 
+      value="string,string,string,..." - The item name for the tool, with `,` separating each fuel and slot. There can only be 
+         1 required fuel per slot.
+    />
+    ...
+  </property>
+  ...
+</block>
+```
+The Controller the top most child classes to be using the `RequiredItemStack` controller, instead of using the `ItemStack` controller
+like vanilla does.
+
+windows.xml
+```XML
+<grid
+    ...
+    controller="Quartz.WorkstationFuelGrid, Quartz"
+    ...
+>
+ <widget
+  ...
+  controller="RequiredItemStack"
+  ...
+ >
+</grid>
+```
+With this, only 1 WorkstationFuelGrid window is required.
+
+## Quartz.WorkstationToolGrid
+
+This controller allows replaces the vanilla `WorkstationToolGrid` controller. The usage of this controller allows only needing
+1 window for a Workstation's Tool Grid. Normally with vanilla, each workstation that has a tool grid, the windowgroup for that workstation
+would require its own unique tool grid window. This is done by changing how the required tools are defined for a workstation.
+
+### Using the WorkstationToolGrid Controller
+
+Required tools are now defined in the blocks.xml file for each workstation. If the required tools are not defined for a given
+workstation, the slots will not restrict what items can go in the slot. Quartz currently adds the vanilla workstation's required 
+tools property, so no additional work is required. But if adding a new workstation or want to change the required tools, 
+the blocks.xml file will need to be modified.
+
+Defining the workstation's required tools is done by adding a property to the `Workstation` properties of a workstation in the blocks.xml  
+
+blocks.xml
+```XML
+<block name="workstation_name">
+  <property class="Workstation">
+    ...
+    <property name="RequiredTools" 
+      value="string,string,string,..." - The item name for the tool, with `,` separating each tool and slot. There can only be 
+         1 required tool per slot.
+    />
+    ...
+  </property>
+  ...
+</block>
+```
+The Controller the top most child classes to be using the `RequiredItemStack` controller.
+
+windows.xml
+```XML
+<grid
+    ...
+    controller="Quartz.WorkstationToolGrid, Quartz"
+    ...
+>
+ <widget
+  ...
+  controller="RequiredItemStack"
+  ...
+ >
+</grid>
+```
+The window that the WorkstationToolGrid is in can now replace the existing vanilla windows that were used for any Workstation Tool Grids.
