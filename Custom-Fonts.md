@@ -35,7 +35,7 @@ Once you have a Unity Font Asset or a NGUIFont, you need to bundle your custom f
 
 To be able to use the font in game, you are required to specify the name of the font that will be used to be reference in the UI xmls and specify the location of the asset bundle and font.
 
-If you do not have an existing styles.xml file for you mod, create on and put it in your mod's config folder under one of the ui folders. It is recommended to put it in the XUi_Common folder.
+If you do not have an existing styles.xml file for your mod, create one and put it in your mod's config folder under the XUi_Common folder.
 
 If you packaged the font as a Unity Font Asset, add the following line
 ```xml
