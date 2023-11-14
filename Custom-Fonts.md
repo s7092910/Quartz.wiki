@@ -39,18 +39,18 @@ If you do not have an existing styles.xml file for your mod, create one and put 
 
 If you packaged the font as a Unity Font Asset, add the following line
 ```xml
-<append xpath="/styles/Fonts[@name=UnityFonts]">
+<append xpath="/styles/Fonts[@name='UnityFonts']">
   <font_entry name="Name of Font" value="#@modfolder(Your mod's name)://Path in your Mods folder to the Asset Bundle?Path to the Font in the Asset Bundle"/>
 </append>
 
 For Example
-<append xpath="/styles/Fonts[@name=UnityFonts]">
+<append xpath="/styles/Fonts[@name='UnityFonts']">
   <font_entry name="Blocky Best" value="#@modfolder(Quartz)://Fonts/font?Assets/Fonts/Blocky Best.ttf"/>
 </append>
 ```
 If you packaged the font as a NGUIFont, add the following line instead
 ```xml
-<append xpath="/styles/Fonts[@name=NGUIFonts]">
+<append xpath="/styles/Fonts[@name='NGUIFonts']">
   <font_entry name="Name of Font" value="#@modfolder(Your mod's name)://Path in your Mods folder to the Asset Bundle?Path to the Font in the Asset Bundle"/>
 </append>
 ```
@@ -59,13 +59,13 @@ If you packaged the font as a NGUIFont, add the following line instead
 
 It is possible to load a TrueType Font that is installed on a user's computer instead. To do so, like the other two methods, add the following line to your styles.xml
 ```xml
-<append xpath="/styles/Fonts[@name=OSFonts]">
+<append xpath="/styles/Fonts[@name='OSFonts']">
   <font_entry name="Name of Font" value="Name of Font"/>
 </append>
 
 For Example, this is what it will look like if you want to load the Arial and Stencil font if they are installed on the user's computer.
 
-<append xpath="/styles/Fonts[@name=OSFonts]">
+<append xpath="/styles/Fonts[@name='OSFonts']">
   <font_entry name="Arial" value="Arial"/>
   <font_entry name="Stencil" value="Stencil"/>
 </append>
