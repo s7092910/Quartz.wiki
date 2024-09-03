@@ -1,4 +1,4 @@
-![](https://github.com/s7092910/Quartz/blob/main/images/Logo_1080_banner.png)
+![](https://github.com/s7092910/Quartz/blob/main/Images/Q_logo_subtle_shadow.png)
 
 Welcome to the Quartz. Quartz is a UI modding framework for 7 Days to Die. It adds new XUi Widgets and XUi Controllers that give modders more freedom on creating new and powerful UIs for 7 Days to Die.
 
