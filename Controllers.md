@@ -534,7 +534,7 @@ This controller allows replaces the vanilla `WorkstationFuelGrid` controller. Th
 fuel grid to only accept a certain item type. For example, this can be used to set all the fuel slots to only accept wood. One limitation is
 that the item must be a valid fuel type.
 
-### Using the WorkstationToolGrid Controller
+### Using the WorkstationFuelGrid Controller
 
 Required Fuels are defined in the blocks.xml file for each workstation. If a workstation doesn't have any required fuels defined, the slots
 will act like normal fuel slots, accepting any fuel item.
