@@ -7,9 +7,9 @@ you can start using the new widgets in your mod.
 
 * [`animatedsprite`](#animated-sprite) A sprite that plays an animation
 * [`curvedlabel`](#curved-label) A label that curves the text
-* [`scrollview`](#scrollview) A widget container that is scrollable
-* [`scrollbar`](#scrollbar) A scrollbar that is usable with the `scrollview` to scroll the `scrollview`
-* [`videoplayer`](#videoplayer) A widget that is able to play videos on it.
+* [`scrollview`](#scrollview) A widget container that is scrollable - Removed in v8.0.0, use the Vanilla View
+* [`scrollbar`](#scrollbar) A scrollbar that is usable with the `scrollview` to scroll the `scrollview` - Removed in v8.0.0, use the Vanilla View
+* [`videoplayer`](#videoplayer) A widget that is able to play videos on it. - Removed in v8.0.0, use the Vanilla View
 
 ## Overview on using the Widgets
 
@@ -87,7 +87,7 @@ The widget is added the same way as other widgets, where it is defined in the xm
     flip="true" and draw_outwards="true"
 </p>
 
-## ScrollView
+## ScrollView  - Removed in v8.0.0, use the Vanilla View
 
 The Scroll View is a new widget that creates a scrollable viewport for widgets that are children of the `scrollview`. It can
 be used in tandem with the `scrollbar`. A player can scroll the `scrollview` by hovering their mouse over the `scrollview`
@@ -146,7 +146,7 @@ size of the `scrollview`.
 >
 ```
 
-## Scrollbar
+## Scrollbar  - Removed in v8.0.0, use the Vanilla View
 
 <p align="center" width="100%">
     <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/Scrollbar.gif"> <br>
@@ -227,7 +227,7 @@ feature to scroll will not be available.
 
 It is recommended if you use a `<button>` for either the handle or the background that `hoverscale` is set to 1.
 
-## VideoPlayer
+## VideoPlayer  - Removed in v8.0.0, use the Vanilla View
 
 The VideoPlayer is a new widget that displays and plays a video in the UI. This can be useful to show tutorials to players or add
 some spice to the UI. The videoplayer is able to play videos that are on the user's pc or it can fetch the video from an online source.
