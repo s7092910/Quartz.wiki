@@ -87,7 +87,9 @@ The widget is added the same way as other widgets, where it is defined in the xm
     flip="true" and draw_outwards="true"
 </p>
 
-## ScrollView  - Removed in v8.0.0, use the Vanilla View
+## ScrollView
+
+**Removed in v8.0.0, use the Vanilla View**
 
 The Scroll View is a new widget that creates a scrollable viewport for widgets that are children of the `scrollview`. It can
 be used in tandem with the `scrollbar`. A player can scroll the `scrollview` by hovering their mouse over the `scrollview`
@@ -146,7 +148,9 @@ size of the `scrollview`.
 >
 ```
 
-## Scrollbar  - Removed in v8.0.0, use the Vanilla View
+## Scrollbar
+
+**Removed in v8.0.0, use the Vanilla View**
 
 <p align="center" width="100%">
     <img width="33%" src="https://github.com/s7092910/Quartz/blob/main/images/Scrollbar.gif"> <br>
@@ -227,7 +231,9 @@ feature to scroll will not be available.
 
 It is recommended if you use a `<button>` for either the handle or the background that `hoverscale` is set to 1.
 
-## VideoPlayer  - Removed in v8.0.0, use the Vanilla View
+## VideoPlayer
+
+**Removed in v8.0.0, use the Vanilla View**
 
 The VideoPlayer is a new widget that displays and plays a video in the UI. This can be useful to show tutorials to players or add
 some spice to the UI. The videoplayer is able to play videos that are on the user's pc or it can fetch the video from an online source.
